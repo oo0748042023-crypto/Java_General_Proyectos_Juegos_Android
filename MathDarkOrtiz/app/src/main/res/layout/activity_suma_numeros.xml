@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@color/cyber_background_dark"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center_horizontal"
+    tools:context=".SumaNumerosActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Objetivo:"
+        android:textSize="20sp"
+        android:textColor="@color/cyber_text_light"
+        android:layout_marginTop="30dp"/>
+
+    <TextView
+        android:id="@+id/tvNumeroObjetivo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="42"
+        android:textSize="48sp"
+        android:textColor="@color/cyber_accent"
+        android:textStyle="bold"
+        android:layout_marginBottom="40dp"/>
+
+    <GridLayout
+        android:id="@+id/gridLayoutNumeros"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:columnCount="4"
+        android:layout_gravity="center"
+        android:padding="8dp"
+        android:background="@drawable/rounded_cyber_background" />
+
+    <Button
+        android:id="@+id/btnVerificarSuma"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp"
+        android:text="Verificar Suma"
+        android:backgroundTint="@color/cyber_primary"
+        android:textColor="@color/white" />
+
+    <Button
+        android:id="@+id/btnVolverMenus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="start|top"
+        android:padding="16dp"
+        android:text="Menú de Niveles" />
+
+</LinearLayout>

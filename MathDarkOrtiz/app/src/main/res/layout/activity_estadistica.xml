@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@color/cyber_background_dark"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="16dp"
+    tools:context=".EstadisticaActivity">
+
+    <TextView
+        android:id="@+id/tvEstadisticasTitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:text="Mis Estadísticas"
+        android:textColor="@color/cyber_primary"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="20dp"/>
+
+    <TextView
+        android:id="@+id/tvUsuarioActual"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Estadísticas para: [Nombre]"
+        android:textColor="@color/cyber_text_light"
+        android:textSize="20sp"
+        android:layout_marginBottom="40dp"/>
+
+    <TextView
+        android:id="@+id/tvMensajeEstadisticas"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Aquí se mostrarán tus datos de juego."
+        android:textColor="@color/cyber_accent"
+        android:textSize="18sp"
+        android:gravity="center"/>
+
+</LinearLayout>

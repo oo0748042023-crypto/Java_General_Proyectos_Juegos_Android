@@ -1,0 +1,22 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.SaltoAngryBird" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <item name="colorPrimary">@color/coloPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+        <item name="android:windowBackground">@color/colorBackground</item>
+        <item name="android:textColorPrimary">@color/colorTextPrimary</item>
+        <item name="android:textColorSecondary">@color/colorTextSecundary</item>
+    </style>
+
+    <style name="Theme.SaltoAngryBird" parent="Base.Theme.SaltoAngryBird" >
+        <item name="android:textColor">@color/colorTextPrimary</item>
+        <item name="colorButtonNormal">@color/colorButtonNormal</item>
+    </style>
+    <!--<style name="AppTheme.Button." parent="Widget.AppCompat.Button.Colored">
+        <item name="android:textColor">@color/colorTextPrimary</item>
+        <item name="colorButtonNormal">@color/colorButtonNormal</item>
+    </style>-->
+</resources>

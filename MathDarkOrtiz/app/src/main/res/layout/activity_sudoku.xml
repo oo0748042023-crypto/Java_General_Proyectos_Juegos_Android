@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@color/cyber_background_dark"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center_horizontal"
+    tools:context=".SudokuActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Sudoku Cyber"
+        android:textSize="30sp"
+        android:textColor="@color/cyber_accent"
+        android:layout_marginTop="30dp"
+        android:layout_marginBottom="40dp"/>
+
+    <GridLayout
+        android:id="@+id/gridLayoutSudoku"
+        android:layout_width="261dp"
+        android:layout_height="281dp"
+        android:layout_gravity="center"
+        android:background="@color/black"
+        android:columnCount="9"
+        android:padding="4dp"
+        android:rowCount="9" />
+
+    <LinearLayout
+       android:id="@+id/layoutTecladoNumerico"
+       android:layout_width="wrap_content"
+       android:layout_height="wrap_content"
+       android:orientation="horizontal"
+       android:layout_marginTop="40dp"
+       android:gravity="center"
+       android:background="@drawable/rounded_cyber_background"
+       android:padding="10dp">
+       <TextView
+           android:layout_width="wrap_content"
+           android:layout_height="wrap_content"
+           android:text="[Teclado 1-9]"
+           android:textColor="@color/cyber_text_light"/>
+
+   </LinearLayout>
+    <Button
+        android:id="@+id/btnComprobarSudoku"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Comprobar Sudoku" />
+
+</LinearLayout>

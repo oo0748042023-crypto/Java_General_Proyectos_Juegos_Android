@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cyber_background_dark"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/logo_app"
+        android:layout_width="120dp"
+        android:layout_height="12dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="50dp"
+        android:src="@drawable/ic_launcher_foreground"
+        android:contentDescription="Logo del juego" />
+
+    <TextView
+        android:id="@+id/tvBienvenida"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/logo_app"
+        android:layout_marginTop="40dp"
+        android:text="Bienvenido, Jugador!"
+        android:textColor="@color/cyber_accent"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:gravity="center_horizontal" />
+
+    <TextView
+        android:id="@+id/tvMensaje"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tvBienvenida"
+        android:layout_marginTop="15dp"
+        android:text="Prepárate para un desafío cibernético."
+        android:textColor="@color/cyber_text_light"
+        android:textSize="18sp"
+        android:gravity="center_horizontal" />
+
+    <Button
+        android:id="@+id/btnComenzar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tvMensaje"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="60dp"
+        android:paddingLeft="40dp"
+        android:paddingRight="40dp"
+        android:text="Comenzar"
+        android:textSize="20sp"
+        android:backgroundTint="@color/cyber_primary"
+        android:textColor="@color/white"
+        android:stateListAnimator="@null"
+        />
+
+    <TextView
+        android:id="@+id/tvVersion"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="20dp"
+        android:text="Versión 1.0"
+        android:textColor="@color/cyber_text_light"
+        android:textSize="12sp" />
+
+</RelativeLayout>

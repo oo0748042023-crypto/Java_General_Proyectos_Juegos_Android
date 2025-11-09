@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@color/cyber_background_dark"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center_horizontal"
+    tools:context=".NumerosCruzadosActivity">
+
+    <TextView
+        android:id="@+id/tvCronometro"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tiempo: 00:00"
+        android:textSize="24sp"
+        android:textColor="@color/cyber_accent"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="30dp"/>
+
+    <GridLayout
+        android:id="@+id/gridLayoutGame"
+        android:layout_width="302dp"
+        android:layout_height="428dp"
+        android:layout_gravity="center"
+        android:background="@color/cyber_background_light"
+        android:columnCount="3"
+        android:padding="4dp"
+        tools:columnCount="7" />
+
+    <Button
+        android:id="@+id/btnComprobar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        android:text="Comprobar Solución"
+        android:backgroundTint="@color/cyber_primary"
+        android:textColor="@color/white"
+        android:paddingStart="30dp"
+        android:paddingEnd="30dp" />
+
+</LinearLayout>

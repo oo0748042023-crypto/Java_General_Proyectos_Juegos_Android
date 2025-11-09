@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@color/cyber_background_dark"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center_horizontal"
+    tools:context=".CalculoInterativoActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Resuelve la Ecuación"
+        android:textSize="26sp"
+        android:textColor="@color/cyber_accent"
+        android:layout_marginTop="40dp"
+        android:layout_marginBottom="40dp"/>
+
+    <LinearLayout
+        android:id="@+id/layoutEcuacion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="5 + "
+            android:textSize="32sp"
+            android:textColor="@color/cyber_text_light"/>
+
+        <EditText
+            android:id="@+id/etValorFaltante"
+            android:layout_width="80dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:inputType="numberSigned"
+            android:maxLength="3"
+            android:textSize="32sp"
+            android:textColor="@color/cyber_glow"
+            android:backgroundTint="@color/cyber_primary"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=" = 15"
+            android:textSize="32sp"
+            android:textColor="@color/cyber_text_light"/>
+    </LinearLayout>
+    <Button
+        android:id="@+id/btnResolver"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="60dp"
+        android:text="Resolver"
+        android:backgroundTint="@color/cyber_primary"
+        android:textColor="@color/white"/>
+
+</LinearLayout>

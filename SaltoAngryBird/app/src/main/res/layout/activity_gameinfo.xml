@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="16dp"
+    android:background="@color/colorBackground"
+    tools:context=".GameInfoActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Informacion del Juego"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/colorAccent"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:padding="8dp"
+        android:text="El objetivo es intercanbiar los pajaros de lugar. Los pájaros de la izquierda deben terminar en la derecha, y viceversa. Solo pueden saltar un espacio vacío o sobre otro pájaro. "
+        android:textSize="16sp"
+        android:textColor="@color/colorTextPrimary"
+        android:layout_marginBottom="32dp"/>
+
+    <Button
+        android:id="@+id/btn_back_menu_info"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Back"
+        android:backgroundTint="@color/colorAccent"
+        android:textColor="@color/colorTextPrimary"/>
+
+</LinearLayout>

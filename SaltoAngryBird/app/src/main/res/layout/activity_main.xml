@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:id="@+id/top_bar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="8dp"
+        android:gravity="center_vertical"
+        android:background="#80000000"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <TextView
+            android:id="@+id/tv_score"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Puntuacion: 0"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/colorAccent" />
+
+        <TextView
+            android:id="@+id/tv_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tiempo: 00:00"
+            android:textSize="18sp"
+            android:layout_marginStart="16dp"
+            android:textColor="@color/colorAccent" />
+        
+        <View
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_weight="1"/>
+
+        <Button
+            android:id="@+id/btn_pausa"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pausa"
+            android:background="@color/colorAccent"
+            android:textColor="@color/coloPrimary"/>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/LinearLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_margin="16dp"
+        android:gravity="center"
+        app:layout_constraintTop_toBottomOf="@id/top_bar"
+        app:layout_constraintBottom_toBottompOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+        
+        <LinearLayout
+            android:layout_width="80dp"
+            android:layout_height="120dp"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:layout_marginEnd="4dp">
+            <!--- estas van aqui las imagenes -->
+            <!-- imagen id falta y piedar donde poner la imagenes de los pajaros y sin fondo-->
+            <ImageView
+                android:id="@+id/img1"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:scaleType="fitCenter"
+                android:adjustViewBounds="true"
+                android:contentDescription="Pajaro 1"/>
+            <ImageView
+                android:id="@+id/pierda1"
+                android:layout_width="80dp"
+                android:layout_height="40dp"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/Gemini_Piedra"
+                android:contentDescription="Piedra 1"/>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="80dp"
+            android:layout_height="120dp"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:layout_marginEnd="4dp">
+            <!--- estas van aqui las imagenes -->
+            <!-- imagen id falta y piedar-->
+            <ImageView
+                android:id="@+id/img2"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/Gemini_Red"
+                android:adjustViewBounds="true"
+                android:contentDescription="Pajaro 2"/>
+            <ImageView
+                android:id="@+id/pierda2"
+                android:layout_width="80dp"
+                android:layout_height="40dp"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/Gemini_Piedra"
+                android:contentDescription="Piedra 2"/>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="80dp"
+            android:layout_height="120dp"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:layout_marginEnd="4dp">
+            <!--- estas van aqui las imagenes -->
+            <!-- imagen id falta y piedar-->
+            <ImageView
+                android:id="@+id/img3"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:scaleType="fitCenter"
+                android:adjustViewBounds="true"
+                android:contentDescription="Pajaro 3"/>
+            <ImageView
+                android:id="@+id/pierda3"
+                android:layout_width="80dp"
+                android:layout_height="40dp"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/Gemini_Piedra"
+                android:contentDescription="Piedra 3"/>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="80dp"
+            android:layout_height="120dp"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:layout_marginEnd="4dp">
+            <!--- estas van aqui las imagenes -->
+            <!-- imagen id falta y piedar-->
+            <ImageView
+                android:id="@+id/img4"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:scaleType="fitCenter"
+                android:adjustViewBounds="true"
+                android:contentDescription="Pajaro 4"/>
+            <ImageView
+                android:id="@+id/pierda4"
+                android:layout_width="80dp"
+                android:layout_height="40dp"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/Gemini_Piedra"
+                android:contentDescription="Piedra 4"/>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="80dp"
+            android:layout_height="120dp"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:layout_marginEnd="4dp">
+            <!--- estas van aqui las imagenes -->
+            <!-- imagen id falta y piedar-->
+            <ImageView
+                android:id="@+id/img5"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:scaleType="fitCenter"
+                android:adjustViewBounds="true"
+                android:contentDescription="Pajaro 5"/>
+            <ImageView
+                android:id="@+id/pierda5"
+                android:layout_width="80dp"
+                android:layout_height="40dp"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/Gemini_Piedra"
+                android:contentDescription="Piedra 5"/>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="80dp"
+            android:layout_height="120dp"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:layout_marginEnd="4dp">
+            <!--- estas van aqui las imagenes -->
+            <!-- imagen id falta y piedar-->
+            <ImageView
+                android:id="@+id/img6"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:scaleType="fitCenter"
+                android:adjustViewBounds="true"
+                android:contentDescription="Pajaro 6"/>
+            <ImageView
+                android:id="@+id/pierda6"
+                android:layout_width="80dp"
+                android:layout_height="40dp"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/Gemini_Piedra"
+                android:contentDescription="Piedra 6"/>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="80dp"
+            android:layout_height="120dp"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:layout_marginEnd="4dp">
+            <!--- estas van aqui las imagenes -->
+            <!-- imagen id falta y piedar-->
+            <ImageView
+                android:id="@+id/img7"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:scaleType="fitCenter"
+                android:adjustViewBounds="true"
+                android:contentDescription="Pajaro 7"/>
+            <ImageView
+                android:id="@+id/pierda7"
+                android:layout_width="80dp"
+                android:layout_height="40dp"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/Gemini_Piedra"
+                android:contentDescription="Piedra 7"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@color/cyber_background_dark"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="16dp"
+    tools:context=".NivelActivity">
+
+    <TextView
+        android:id="@+id/tvTituloNivel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Selecciona la dificultad"
+        android:textColor="@color/cyber_primary"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="50dp"/>
+
+    <Button
+        android:id="@+id/btnFacil"
+        style="@style/Widget.AppCompat.Button.Colored"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="25dp"
+        android:text="Fácil"
+        android:textSize="22sp"
+        android:paddingTop="18dp"
+        android:paddingBottom="18dp"
+        android:backgroundTint="@color/cyber_accent"
+        android:textColor="@color/black" />
+
+    <Button
+        android:id="@+id/btnMedio"
+        style="@style/Widget.AppCompat.Button.Colored"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="25dp"
+        android:text="Medio"
+        android:textSize="22sp"
+        android:paddingTop="18dp"
+        android:paddingBottom="18dp"
+        android:backgroundTint="@color/cyber_accent"
+        android:textColor="@color/black" />
+
+    <Button
+        android:id="@+id/btnDificil"
+        style="@style/Widget.AppCompat.Button.Colored"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:text="Difícil"
+        android:textSize="22sp"
+        android:paddingTop="18dp"
+        android:paddingBottom="18dp"
+        android:backgroundTint="@color/cyber_accent"
+        android:textColor="@color/black" />
+
+    <Button
+        android:id="@+id/btnVolverPrincipal"
+        style="@style/Widget.AppCompat.Button.Colored"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="25dp"
+        android:text="volver"
+        android:textSize="22sp"
+        android:paddingTop="18dp"
+        android:paddingBottom="18dp"
+        android:backgroundTint="@color/cyber_accent"
+        android:textColor="@color/black" />
+
+</LinearLayout>
